@@ -1,12 +1,12 @@
 # Installing the release
-Want to create your own Mango bot? You're at the right place. Let's begin the tutorial.
+Want to create your own Mango bot? You're in the right place. Let's begin the tutorial.
 
 ## Requirements
 - Having [Node.JS installed](https://nodejs.org/en/) on your PC
 - Already having created your [Discord bot](https://discordapp.com/developers/applications/)
 
 ## Downloading the release
-First, download the [latest release](https://github.com/Ma15fo43/Mango/releases). Be sure to chose the `.zip` compressed folder!
+First, download the [latest release](https://github.com/Ma15fo43/Mango/releases). Be sure to choose the `.zip` compressed folder!
 
 ## Setting up the bot
 Then, unzip the binary you just downloaded. Enter that folder with your CMD/Terminal.
