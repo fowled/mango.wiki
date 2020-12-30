@@ -11,7 +11,7 @@
 * Create a Genius [API key](https://genius.com/api-clients).
 
 ## Installation
-1. Start by cloning the repo - ```git clone https://github.com/mazzlabs/discord.ts.git```
+1. Start by cloning the repo - ```git clone https://github.com/mazzlabs/mango.git```
 2. ```cd``` into the created folder and install dependencies - ```npm install```
 3. Add your bot token and your Genius API into the ```.env``` file
 4. Compile your code - ```npm install -g typescript && tsc```
