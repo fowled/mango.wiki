@@ -28,5 +28,5 @@ Mango's code is in the ```src/``` folder, divided into subfolders that are prett
 - [```utils/```](https://github.com/mazzlabs/mango/tree/master/src/utils) → Folder containing various util files
 
 ## Report a bug
-You can report an issue [here](https://github.com/mazzlabs/discord.ts-template/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc). <br>
-You may also create a pull request [at this link](https://github.com/mazzlabs/discord.ts-template/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc).
+You can report an issue [here](https://github.com/mazzlabs//mango/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc). <br>
+You may also create a pull request [at this link](https://github.com/mazzlabs/mango/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc).
